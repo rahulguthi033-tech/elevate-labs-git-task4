@@ -1,5 +1,5 @@
 
-# DevOps Git Workflow Project
+# DevOps Git Workflow Project - Version 3
 
 ## Project Overview
 This project demonstrates Git and GitHub version control practices as part of the Elevate Labs DevOps Internship Task 4.
