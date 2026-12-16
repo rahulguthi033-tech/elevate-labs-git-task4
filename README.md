@@ -86,7 +86,40 @@ This tag represents the first stable version of the project.
 - Writing Markdown documentation.
 
 
+## 📸 Task Execution Screenshots
+
+The following screenshots demonstrate the practical implementation of Git and GitHub version control.
+
+### 1. Git Repository Initialization
+![Git Init](screenshots/01-git-init.png)
+
+### 2. First Commit
+![First Commit](screenshots/02-first-commit.png)
+
+### 3. Branch Creation
+![Branch Creation](screenshots/03-branch-creation.png)
+
+### 4. Feature to Dev Pull Request
+![Feature to Dev PR](screenshots/04-feature-to-dev-pr.png)
+
+### 5. Dev to Main Pull Request
+![Dev to Main PR](screenshots/05-dev-to-main-pr.png)
+
+### 6. Merge Conflict Resolution
+![Merge Conflict](screenshots/06-merge-conflict.png)
+
+### 7. Git Stash
+![Git Stash](screenshots/07-git-stash.png)
+
+### 8. Git Tags
+![Git Tags](screenshots/08-git-tags.png)
+
+### 9. GitHub Repository
+![GitHub Repository](screenshots/09-github-repository.png)
+
+## Author
 Gutti Rahul
+
 ## Internship
 
 Elevate Labs – DevOps Internship
