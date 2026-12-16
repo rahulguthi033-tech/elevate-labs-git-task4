@@ -13,6 +13,13 @@ To manage a DevOps project using Git best practices.
 - Git Bash
 - Windows
 
+## Learning Outcomes
+
+- Understanding Git initialization.
+- Understanding staging and commits.
+- Learning Git version control.
+- Practicing Git best practices.
+
 ## Tasks Performed
 1. Initialized a Git repository.
 2. Created main, dev, and feature branches.
