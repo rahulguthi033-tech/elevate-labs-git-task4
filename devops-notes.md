@@ -23,3 +23,32 @@ Git is a distributed version control system used to track changes in source code
 4. Push changes to GitHub.
 5. Create Pull Requests.
 6. Merge approved changes.
+
+
+## Git Branching
+
+Branches allow developers to work independently.
+
+Example:
+- main
+- dev
+- feature
+
+## Pull Requests
+
+Pull Requests allow developers to review changes before merging branches.
+
+## Merge Conflict
+
+A merge conflict occurs when Git cannot automatically combine changes.
+
+## Git Stash
+
+Git stash temporarily stores unfinished changes.
+
+## Git Tags
+
+Git tags identify specific versions of a project.
+
+Example:
+v1.0.0
